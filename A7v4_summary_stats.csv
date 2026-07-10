@@ -1,0 +1,2 @@
+mean_eps_natural,mean_eps_vax,mean_clearance_natural,mean_clearance_vax,mean_reduction,median_reduction,sd_clearance_natural,sd_clearance_vax,variance_reduction_pct,p95_clearance_natural,p95_clearance_vax,pct_benefiting,pct_zero_benefit,pct_nat_at_cap,pct_vax_at_cap
+0.2185901709057416,0.5937281597092834,15.208779441759166,13.116812289137895,2.0919671526212706,2.0265031641886857,0.6421540453862143,0.3757737163504066,65.75679906965047,16.40280943830462,13.804446260735576,100,0,0,0
